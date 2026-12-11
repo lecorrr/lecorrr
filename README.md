@@ -17,22 +17,48 @@
 
 <h3 align="center">More projects</h3>
 
-<p align="center">
-  <a href="https://github.com/lecorrr/bank-integration"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-bank-integration.svg"><img src="assets/light/more-bank-integration.svg" width="408" alt="bank-integration: ISO 20022 payments with other banks, reconciled daily. Java, with Apache Camel, RabbitMQ, Kafka."></picture></a>
-  <a href="https://github.com/lecorrr/bank-open-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-bank-open-api.svg"><img src="assets/light/more-bank-open-api.svg" width="408" alt="bank-open-api: Open banking API: consents, accounts and payments. Java, with Spring Boot, Keycloak, Traefik."></picture></a>
-  <a href="https://github.com/lecorrr/solar-estimator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-solar-estimator.svg"><img src="assets/light/more-solar-estimator.svg" width="408" alt="solar-estimator: Rooftop solar sizing and payback from an hourly model. Java, with Spring Boot, PostgreSQL, Docker."></picture></a>
-  <a href="https://github.com/lecorrr/shop-finder-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-shop-finder-api.svg"><img src="assets/light/more-shop-finder-api.svg" width="408" alt="shop-finder-api: Finds nearby shops that stock a product, cheapest first. Python, with Django, PostgreSQL, MongoDB."></picture></a>
-  <a href="https://github.com/lecorrr/booking-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-booking-api.svg"><img src="assets/light/more-booking-api.svg" width="408" alt="booking-api: Slot booking where Postgres rules out double bookings. Python, with Django, PostgreSQL, Celery."></picture></a>
-  <a href="https://github.com/lecorrr/lead-radar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-lead-radar.svg"><img src="assets/light/more-lead-radar.svg" width="408" alt="lead-radar: Finds firms worth contacting and drafts a first message. AI and ML, with n8n, Python, Airtable."></picture></a>
-  <a href="https://github.com/lecorrr/loan-intake-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-loan-intake-agents.svg"><img src="assets/light/more-loan-intake-agents.svg" width="408" alt="loan-intake-agents: LangGraph agents take a loan application to a CRM deal. AI and ML, with LangGraph, Ollama, EspoCRM."></picture></a>
-  <a href="https://github.com/lecorrr/policy-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-policy-assistant.svg"><img src="assets/light/more-policy-assistant.svg" width="408" alt="policy-assistant: Role-filtered answers with citations, in Ukrainian. AI and ML, with PostgreSQL, pgvector, Ollama."></picture></a>
-  <a href="https://github.com/lecorrr/inbox-triage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-inbox-triage.svg"><img src="assets/light/more-inbox-triage.svg" width="408" alt="inbox-triage: Sorts emails, chats and calls into CRM queues. AI and ML, with n8n, FastAPI, faster-whisper."></picture></a>
-  <a href="https://github.com/lecorrr/edge-ml-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-edge-ml-lab.svg"><img src="assets/light/more-edge-ml-lab.svg" width="408" alt="edge-ml-lab: Sensor anomaly detection, int8 model on an ESP32-S3. AI and ML, with TensorFlow Lite Micro, ESP32-S3."></picture></a>
-  <a href="https://github.com/lecorrr/bank-ops-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-bank-ops-lab.svg"><img src="assets/light/more-bank-ops-lab.svg" width="408" alt="bank-ops-lab: Operating a corporate banking system on Oracle Linux. Operations, with Ansible, WildFly, Oracle."></picture></a>
-  <a href="https://github.com/lecorrr/fleetwatch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-fleetwatch.svg"><img src="assets/light/more-fleetwatch.svg" width="408" alt="fleetwatch: Agentless audit of Linux and Windows Server fleets. Operations, with Python, SSH, WinRM."></picture></a>
-  <a href="https://github.com/lecorrr/portfolio-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-portfolio-server.svg"><img src="assets/light/more-portfolio-server.svg" width="408" alt="portfolio-server: Hosts the Python APIs on one small EC2 instance. Operations, with AWS EC2, Caddy, Docker."></picture></a>
-  <a href="https://github.com/lecorrr/n8n-integration-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more-n8n-integration-lab.svg"><img src="assets/light/more-n8n-integration-lab.svg" width="408" alt="n8n-integration-lab: n8n flows: ERP to CRM sync, invoice data extraction. Operations, with n8n, PostgreSQL, Ollama."></picture></a>
+<p align="center">Other repositories, by focus. Open a group to see what each one does.</p>
+
+<div align="center">
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/group-java.svg"><img src="assets/light/group-java.svg" width="345" align="middle" alt="Java, 3 repositories"></picture></summary>
+
+<p>
+<a href="https://github.com/lecorrr/bank-integration"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-bank-integration.svg"><img src="assets/light/repo-bank-integration.svg" width="359" alt="bank-integration: ISO 20022 payments with other banks, reconciled daily. Built with Apache Camel, RabbitMQ, Kafka."></picture></a><br>
+<a href="https://github.com/lecorrr/bank-open-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-bank-open-api.svg"><img src="assets/light/repo-bank-open-api.svg" width="359" alt="bank-open-api: Open banking API: consents, accounts and payments. Built with Spring Boot, Keycloak, Traefik."></picture></a><br>
+<a href="https://github.com/lecorrr/solar-estimator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-solar-estimator.svg"><img src="assets/light/repo-solar-estimator.svg" width="359" alt="solar-estimator: Rooftop solar sizing and payback from an hourly model. Built with Spring Boot, PostgreSQL, Docker."></picture></a>
 </p>
+</details>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/group-python.svg"><img src="assets/light/group-python.svg" width="345" align="middle" alt="Python, 2 repositories"></picture></summary>
+
+<p>
+<a href="https://github.com/lecorrr/shop-finder-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-shop-finder-api.svg"><img src="assets/light/repo-shop-finder-api.svg" width="359" alt="shop-finder-api: Finds nearby shops that stock a product, cheapest first. Built with Django, PostgreSQL, MongoDB."></picture></a><br>
+<a href="https://github.com/lecorrr/booking-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-booking-api.svg"><img src="assets/light/repo-booking-api.svg" width="359" alt="booking-api: Slot booking where Postgres rules out double bookings. Built with Django, PostgreSQL, Celery."></picture></a>
+</p>
+</details>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/group-ai-ml.svg"><img src="assets/light/group-ai-ml.svg" width="345" align="middle" alt="AI and ML, 5 repositories"></picture></summary>
+
+<p>
+<a href="https://github.com/lecorrr/lead-radar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-lead-radar.svg"><img src="assets/light/repo-lead-radar.svg" width="359" alt="lead-radar: Finds firms worth contacting and drafts a first message. Built with n8n, Python, Airtable."></picture></a><br>
+<a href="https://github.com/lecorrr/loan-intake-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-loan-intake-agents.svg"><img src="assets/light/repo-loan-intake-agents.svg" width="359" alt="loan-intake-agents: LangGraph agents take a loan application to a CRM deal. Built with LangGraph, Ollama, EspoCRM."></picture></a><br>
+<a href="https://github.com/lecorrr/policy-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-policy-assistant.svg"><img src="assets/light/repo-policy-assistant.svg" width="359" alt="policy-assistant: Role-filtered answers with citations, in Ukrainian. Built with PostgreSQL, pgvector, Ollama."></picture></a><br>
+<a href="https://github.com/lecorrr/inbox-triage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-inbox-triage.svg"><img src="assets/light/repo-inbox-triage.svg" width="359" alt="inbox-triage: Sorts emails, chats and calls into CRM queues. Built with n8n, FastAPI, faster-whisper."></picture></a><br>
+<a href="https://github.com/lecorrr/edge-ml-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-edge-ml-lab.svg"><img src="assets/light/repo-edge-ml-lab.svg" width="359" alt="edge-ml-lab: Sensor anomaly detection, int8 model on an ESP32-S3. Built with TensorFlow Lite Micro, ESP32-S3."></picture></a>
+</p>
+</details>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/group-operations.svg"><img src="assets/light/group-operations.svg" width="345" align="middle" alt="Operations, 4 repositories"></picture></summary>
+
+<p>
+<a href="https://github.com/lecorrr/bank-ops-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-bank-ops-lab.svg"><img src="assets/light/repo-bank-ops-lab.svg" width="359" alt="bank-ops-lab: Operating a corporate banking system on Oracle Linux. Built with Ansible, WildFly, Oracle."></picture></a><br>
+<a href="https://github.com/lecorrr/fleetwatch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-fleetwatch.svg"><img src="assets/light/repo-fleetwatch.svg" width="359" alt="fleetwatch: Agentless audit of Linux and Windows Server fleets. Built with Python, SSH, WinRM."></picture></a><br>
+<a href="https://github.com/lecorrr/portfolio-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-portfolio-server.svg"><img src="assets/light/repo-portfolio-server.svg" width="359" alt="portfolio-server: Hosts the Python APIs on one small EC2 instance. Built with AWS EC2, Caddy, Docker."></picture></a><br>
+<a href="https://github.com/lecorrr/n8n-integration-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-n8n-integration-lab.svg"><img src="assets/light/repo-n8n-integration-lab.svg" width="359" alt="n8n-integration-lab: n8n flows: ERP to CRM sync, invoice data extraction. Built with n8n, PostgreSQL, Ollama."></picture></a>
+</p>
+</details>
+</div>
 
 <h3 align="center">Measured results</h3>
 
