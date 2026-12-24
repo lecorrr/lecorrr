@@ -50,7 +50,7 @@
 <a href="https://github.com/lecorrr/policy-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-policy-assistant.svg"><img src="assets/light/repo-policy-assistant.svg" width="359" alt="policy-assistant: Role-filtered answers with citations, in Ukrainian. Built with PostgreSQL, pgvector, Ollama."></picture></a><br>
 <a href="https://github.com/lecorrr/inbox-triage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-inbox-triage.svg"><img src="assets/light/repo-inbox-triage.svg" width="359" alt="inbox-triage: Sorts emails, chats and calls into CRM queues. Built with n8n, FastAPI, faster-whisper."></picture></a><br>
 <a href="https://github.com/lecorrr/lead-radar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-lead-radar.svg"><img src="assets/light/repo-lead-radar.svg" width="359" alt="lead-radar: Finds firms worth contacting and drafts a first message. Built with n8n, Python, Airtable."></picture></a><br>
-<a href="https://github.com/lecorrr/edge-ml-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-edge-ml-lab.svg"><img src="assets/light/repo-edge-ml-lab.svg" width="359" alt="edge-ml-lab: Vision and sensor models squeezed onto small devices. Built with PyTorch, TensorRT, TFLite."></picture></a>
+<a href="https://github.com/lecorrr/edge-ml-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/repo-edge-ml-lab.svg"><img src="assets/light/repo-edge-ml-lab.svg" width="359" alt="edge-ml-lab: Vision and sensor models made to fit small devices. Built with PyTorch, TensorRT, TFLite."></picture></a>
 </p>
 </details>
 <details>
